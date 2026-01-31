@@ -21,6 +21,8 @@ A feature-rich todo application built with vanilla JavaScript.
 
 ## Live Demo
 
+[Visit todo-rebuilt](https://macnum.github.io/todo-rebuilt/)
+
 ## Technologies
 
 - JavaScript (ES6+)
